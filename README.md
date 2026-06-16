@@ -7,6 +7,8 @@
 
 **W&B პროექტი:** `https://wandb.ai/lloma23-free-university-of-tbilisi-/FER`
 
+**W&B რეპორტი:** `https://wandb.ai/lloma23-free-university-of-tbilisi-/FER/reports/Untitled-Report--VmlldzoxNzI0NjU4Nw`
+
 ---
 
 ## შეჯიბრის აღწერა
